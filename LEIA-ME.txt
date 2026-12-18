@@ -1,0 +1,21 @@
+STAR ENTERPRISES - SITE (versao sem pastas)
+
+Todos os arquivos ficam soltos na mesma pasta.
+
+GITHUB
+1. Descompacte o zip.
+2. No repositorio, clique em Add file > Upload files.
+3. Clique em "choose your files", abra a pasta descompactada, selecione TODOS os arquivos (Ctrl+A) e envie.
+4. Espere todos aparecerem na lista e clique em Commit changes.
+
+RENDER (Static Site)
+- Build Command: deixe vazio (ou echo ok)
+- Publish Directory: ./
+- Depois: Manual Deploy > Deploy latest commit
+
+ONDE MUDAR
+- Textos e traducoes (PT/EN/ES): main.js
+- Texto da Fly AI (ainda com colchetes): chaves fly_ph e fly_p em main.js e a linha [O que a Fly AI faz na pratica] no index.html
+- E-mail e links das empresas: index.html
+- Cores e fontes: style.css
+- Logos: troque os arquivos .png mantendo os nomes (os "-dark" sao as versoes para o modo escuro)
